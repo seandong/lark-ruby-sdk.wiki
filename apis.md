@@ -22,6 +22,7 @@
 
 ### 通讯录
 [`lib/lark/apis/contact.rb`](lib/lark/apis/contact.rb)
+[`lib/lark/apis/user.rb`](lib/lark/apis/user.rb)
 [`lib/lark/apis/search.rb`](lib/lark/apis/search.rb)
 
 | 名称 | 接口 |
